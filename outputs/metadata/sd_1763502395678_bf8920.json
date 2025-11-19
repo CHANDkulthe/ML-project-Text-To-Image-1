@@ -1,0 +1,18 @@
+{
+  "filename": "sd_1763502395678_bf8920.png",
+  "public_url": "/outputs/images/sd_1763502395678_bf8920.png",
+  "thumbnail_url": "/outputs/thumbs/sd_1763502395678_bf8920.jpg",
+  "prompt": "Sample generated image 2",
+  "negative_prompt": null,
+  "model_id": "demo/model",
+  "params": {
+    "height": 512,
+    "width": 512,
+    "num_inference_steps": 25,
+    "guidance_scale": 7.5,
+    "seed": 12346
+  },
+  "timestamp": 1763502395712,
+  "watermarked": false,
+  "uploader": null
+}

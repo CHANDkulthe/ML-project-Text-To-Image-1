@@ -1,0 +1,51 @@
+<!-- templates/index.html -->
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>AI Image Generator — Demo</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>AI Image Generator (Demo)</h1>
+
+    <label>Prompt</label>
+    <textarea id="prompt" rows="3" placeholder="e.g., a futuristic city at sunset, cinematic, ultra-detailed"></textarea>
+
+    <label>Style</label>
+    <select id="style">
+      <option value="">(none)</option>
+      <option value="photorealistic">Photorealistic</option>
+      <option value="oil painting">Oil painting</option>
+      <option value="cartoon">Cartoon</option>
+      <option value="cyberpunk">Cyberpunk</option>
+    </select>
+
+    <div class="controls">
+      <label>Number of images</label>
+      <input id="num_images" type="number" value="1" min="1" max="4">
+
+      <label>Steps</label>
+      <input id="steps" type="number" value="25" min="1" max="150">
+
+      <label>Scale</label>
+      <input id="scale" type="number" value="7.5" min="1" max="30" step="0.1">
+    </div>
+
+    <button id="generateBtn">Generate</button>
+
+    <div id="progressWrap" style="display:none;">
+      <p id="statusText">Queued</p>
+      <progress id="progressBar" value="0" max="100"></progress>
+    </div>
+
+    <div id="results"></div>
+  </div>
+
+  <!-- FIXED JS path -->
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

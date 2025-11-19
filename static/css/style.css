@@ -1,0 +1,108 @@
+/* Global */
+body {
+  font-family: Arial, sans-serif;
+  background: #0606a4;
+  color: #5d0e0e;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main Container */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 24px;
+  background: rgb(57, 150, 92);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Typography */
+h1 {
+  margin-top: 0;
+  font-size: 28px;
+  font-weight: bold;
+  color: #000000;
+}
+
+/* Forms */
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+textarea,
+select,
+input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  background: #fff;
+  transition: border 0.2s ease;
+}
+
+textarea:focus,
+select:focus,
+input[type="number"]:focus {
+  border-color: #2a8;
+}
+
+/* Controls Row */
+.controls {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.controls label {
+  margin-top: 0;
+}
+
+/* Button */
+button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  font-size: 15px;
+  border: none;
+  background: #2a8;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #187a5d;
+}
+
+/* Progress Section */
+#progressWrap {
+  margin-top: 20px;
+}
+
+progress {
+  width: 100%;
+  height: 16px;
+}
+
+/* Output Items */
+.output-item {
+  margin-top: 20px;
+  padding: 12px;
+  border: 1px solid #540a0a;
+  background: #7b1414;
+  border-radius: 8px;
+}
+
+.output-item img {
+  max-width: 100%;
+  border-radius: 6px;
+  margin-top: 10px;
+}

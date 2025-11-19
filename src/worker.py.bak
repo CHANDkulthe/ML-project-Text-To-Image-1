@@ -1,0 +1,35 @@
+# src/worker.py
+# Simple in-memory job worker with module-level convenience functions.
+
+class Worker:
+    def __init__(self):
+        # simple in-memory job store
+        self._jobs = {}
+        self._next = 1
+
+    def create_job(self, data):
+        """Create a job and return its id."""
+        jid = f"job-{self._next}"
+        self._next += 1
+        self._jobs[jid] = {"id": jid, "data": data, "status": "queued"}
+        return jid
+
+    def get_job(self, jid):
+        """Return job dict or None if not found."""
+        return self._jobs.get(jid)
+
+
+# A default module-level worker and simple helper functions
+_default_worker = Worker()
+
+def create_job(data):
+    return _default_worker.create_job(data)
+
+def get_job(jid):
+    return _default_worker.get_job(jid)
+
+
+if __name__ == "__main__":
+    jid = create_job({"test": "ok"})
+    print("Created job id:", jid)
+    print("Job entry:", get_job(jid))
